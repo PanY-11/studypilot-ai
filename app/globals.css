@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 5%, rgba(37, 99, 235, 0.12), transparent 26rem),
+    radial-gradient(circle at 85% 12%, rgba(20, 184, 166, 0.14), transparent 24rem),
+    linear-gradient(180deg, #f8fbff 0%, #f8fafc 44%, #ffffff 100%);
+  color: #0f172a;
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.18);
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+}
